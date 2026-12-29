@@ -19,4 +19,6 @@ Per pubblicare su https://cosmoclick.it:
 
 La prima volta serve l'accesso a Cloudflare: `npx wrangler login`. Caricare le modifiche su `main` non aggiorna il sito su Cloudflare: va lanciato il comando.
 
+`src/cartelle.js` aggiunge la barra finale agli indirizzi delle demo (`cosmoclick.it/NOME?x=1` → `cosmoclick.it/NOME/?x=1`): le demo sono progetti separati, con le loro route.
+
 Il vecchio sito https://manappi.netlify.app è su Netlify. Per non aggiornarlo, metti `[skip netlify]` nel messaggio del commit.
