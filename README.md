@@ -13,7 +13,7 @@ Per provarlo in locale:
 
 Il numero WhatsApp si trova in `public/index.html` in due punti: la costante `WHATSAPP` e il link nella sezione contatti.
 
-Per pubblicare su https://cosmoclick.cosmoclick.workers.dev:
+Per pubblicare su https://cosmoclick.it:
 
     npx wrangler deploy
 
