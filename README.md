@@ -13,11 +13,7 @@ Per provarlo in locale:
 
 Il numero WhatsApp si trova in `public/index.html` in due punti: la costante `WHATSAPP` e il link nella sezione contatti.
 
-Per pubblicare su https://cosmoclick.it:
-
-    npx wrangler deploy
-
-La prima volta serve l'accesso a Cloudflare: `npx wrangler login`. Caricare le modifiche su `main` non aggiorna il sito su Cloudflare: va lanciato il comando.
+Il sito è https://cosmoclick.it. Ogni push su `main` va online da solo su Cloudflare: non si pubblica più a mano.
 
 `src/cartelle.js` aggiunge la barra finale agli indirizzi delle demo (`cosmoclick.it/NOME?x=1` → `cosmoclick.it/NOME/?x=1`): le demo sono progetti separati, con le loro route.
 
