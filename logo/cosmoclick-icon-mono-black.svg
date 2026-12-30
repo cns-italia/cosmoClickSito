@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 190 194" width="512" height="512" role="img" aria-label="CosmoClick Icon Monochrome Black">
+  <defs>
+    <mask id="visor-mono-mask">
+      <rect x="0" y="0" width="150" height="154" fill="black"/>
+      <path d="M 19 98 C 44 71 106 71 131 98 C 134 127 109 152 75 152 C 41 152 16 127 19 98 Z" fill="white"/>
+      <line x1="22" y1="94" x2="117" y2="140" stroke="black" stroke-width="3.8"/>
+      <line x1="86" y1="74" x2="117" y2="140" stroke="black" stroke-width="3.8"/>
+    </mask>
+  </defs>
+  <g id="cosmoclick-symbol" transform="translate(20, 20)" fill="#0B0D12">
+    <path d="M 3 3 L 62 46 L 15 92 L 3 102 L 15 80 Z"/>
+    <path d="M 147 3 L 88 46 L 135 92 L 147 102 L 135 80 Z"/>
+    <rect x="14" y="70" width="122" height="86" mask="url(#visor-mono-mask)"/>
+    <polygon points="4,106 16,97 18,122"/>
+    <polygon points="146,106 134,97 132,122"/>
+  </g>
+</svg>
